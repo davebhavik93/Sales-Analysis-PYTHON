@@ -60,12 +60,11 @@ PYTHONPROJECT1/
 
 The six committed records represent **22 units** and **$13,700 in revenue**. These are sample-level calculations only; the notebook recalculates the metrics directly from the CSV each time it runs.
 
-## Limitations and next steps
+## Limitations
 
 - Six transactions are insufficient for reliable business-wide conclusions.
 - All records belong to one category, Electronics.
 - The dataset does not include customer details, discounts, returns or product costs.
-- A stronger next version would use a larger dataset, add customer and profitability analysis, and publish a Power BI dashboard.
 
 ## Project files
 
